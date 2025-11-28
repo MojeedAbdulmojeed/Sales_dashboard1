@@ -112,7 +112,7 @@ Open it using Power BI Desktop
 
 Explore insights using slicers, filters, and visual interactions
 
-👤 Author
+Author
 
 Mojeed Abdulmojeed
 Data Analyst | Power BI Developer
